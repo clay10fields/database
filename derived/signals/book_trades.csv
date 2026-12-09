@@ -141,7 +141,7 @@ E_experiments_final,ALGO,CROWD_24H,1796342400,2026-12-04 00:00:00,closed,-10.1,S
 E_experiments_final,NEAR,CROWD_24H,1796371200,2026-12-04 08:00:00,closed,13.3161,Stress,0.992,0.195,False,CROWD_24H runs on established coins only,,,,
 E_experiments_final,ALGO,CROWD_24H,1796428800,2026-12-05 00:00:00,closed,-10.1,Stress,1.0,0.195,False,CROWD_24H runs on established coins only,,,,
 E_experiments_final,XLM,CROWD_24H,1796688000,2026-12-08 00:00:00,closed,1.5946,Stress,0.9,0.195,True,,1.0,616.65,0.84,9.0
-E_experiments_final,ZEC,CROWD_24H,1796760000,2026-12-08 20:00:00,open,,Stress,0.828,0.195,False,CROWD_24H runs on established coins only,,,,
+E_experiments_final,ZEC,CROWD_24H,1796760000,2026-12-08 20:00:00,closed,2.0841,Stress,0.828,0.195,False,CROWD_24H runs on established coins only,,,,
 F_hot_gate,WLD,CROWD_24H,1790769600,2026-09-30 12:00:00,closed,3.8639,Calm,0.496,0.12,False,CROWD_24H runs on established coins only,,,,
 F_hot_gate,RENDER,CROWD_24H,1790784000,2026-09-30 16:00:00,closed,2.1587,Calm,0.492,0.12,False,CROWD_24H runs on established coins only,,,,
 F_hot_gate,XLM,CROWD_24H,1790798400,2026-09-30 20:00:00,closed,3.0871,Calm,0.516,0.12,False,position below one whole contract,,,,
@@ -284,4 +284,4 @@ F_hot_gate,ALGO,CROWD_24H,1796342400,2026-12-04 00:00:00,closed,-10.1,Stress,1.0
 F_hot_gate,NEAR,CROWD_24H,1796371200,2026-12-04 08:00:00,closed,13.3161,Stress,0.992,0.195,False,CROWD_24H runs on established coins only,,,,
 F_hot_gate,ALGO,CROWD_24H,1796428800,2026-12-05 00:00:00,closed,-10.1,Stress,1.0,0.195,False,CROWD_24H runs on established coins only,,,,
 F_hot_gate,XLM,CROWD_24H,1796688000,2026-12-08 00:00:00,closed,1.5946,Stress,0.9,0.195,True,,1.0,616.65,0.84,9.0
-F_hot_gate,ZEC,CROWD_24H,1796760000,2026-12-08 20:00:00,open,,Stress,0.828,0.195,False,CROWD_24H runs on established coins only,,,,
+F_hot_gate,ZEC,CROWD_24H,1796760000,2026-12-08 20:00:00,closed,2.0841,Stress,0.828,0.195,False,CROWD_24H runs on established coins only,,,,
